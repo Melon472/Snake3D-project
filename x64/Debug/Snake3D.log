@@ -1,0 +1,21 @@
+﻿  Camera.cpp
+  Food.cpp
+  Game.cpp
+D:\Учёба\Курсова\Snake3D\Snake3D\Game.cpp(38,20): warning C4244: аргумент: преобразование "int" в "GLfloat", возможна потеря данных
+D:\Учёба\Курсова\Snake3D\Snake3D\Game.cpp(38,16): warning C4244: аргумент: преобразование "int" в "GLfloat", возможна потеря данных
+D:\Учёба\Курсова\Snake3D\Snake3D\Game.cpp(39,25): warning C4244: аргумент: преобразование "int" в "GLfloat", возможна потеря данных
+D:\Учёба\Курсова\Snake3D\Snake3D\Game.cpp(39,19): warning C4244: аргумент: преобразование "int" в "GLfloat", возможна потеря данных
+D:\Учёба\Курсова\Snake3D\Snake3D\Game.cpp(40,28): warning C4244: аргумент: преобразование "int" в "GLfloat", возможна потеря данных
+D:\Учёба\Курсова\Snake3D\Snake3D\Game.cpp(40,19): warning C4244: аргумент: преобразование "int" в "GLfloat", возможна потеря данных
+D:\Учёба\Курсова\Snake3D\Snake3D\Game.cpp(41,23): warning C4244: аргумент: преобразование "int" в "GLfloat", возможна потеря данных
+D:\Учёба\Курсова\Snake3D\Snake3D\Game.cpp(41,16): warning C4244: аргумент: преобразование "int" в "GLfloat", возможна потеря данных
+  Ground.cpp
+  main.cpp
+  Scene.cpp
+  ScoreIO.cpp
+  Snake.cpp
+  Utils.cpp
+  Создание кода...
+  Snake3D.vcxproj -> D:\Учёба\Курсова\Snake3D\x64\Debug\Snake3D.exe
+  "pwsh.exe" не является внутренней или внешней
+  командой, исполняемой программой или пакетным файлом.
